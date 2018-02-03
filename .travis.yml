@@ -16,7 +16,7 @@ before_install:
     - conda info -a
 
 install: 
-    - conda create -n jwz-env -y pytest lxml python=${TRAVIS_PYTHON_VERSION}
+    - conda create -n jwz-env -y pytest lxml flake8 python=${TRAVIS_PYTHON_VERSION}
     - source activate jwz-env && pip install -e .
 
 script: 
@@ -25,3 +25,4 @@ script:
         pytest
         cd examples/
         python *.py
+        flake8 jwzthreading
