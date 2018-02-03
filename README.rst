@@ -9,9 +9,9 @@ jwzthreading
 
 This is an implementation of a fast and smart algorithm for threading mail messages, as described by Jamie Zawinski at http://www.jwz.org/doc/threading.html.
 
-This fork supports Python 2.7 or 3.3+. It is based on the JWZ implementation by A.M. Kuchling, with later contributions by F.J. Breunig, B. Grégoire, S. Finucane and R. Yurchak.
+This package is a fork of `akuchling/jwzthreading <https://github.com/akuchling/jwzthreading>`_ that supports both Python 2.7 and 3.4+. It is based on the JWZ implementation by A.M. Kuchling, with later contributions by F.J. Breunig, B. Grégoire, S. Finucane and R. Yurchak.
 
-It can be installed with,
+To install this package run,
 
 .. code::
 
