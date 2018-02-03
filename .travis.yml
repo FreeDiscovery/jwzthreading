@@ -2,6 +2,7 @@ language: python
 sudo: False
 matrix:
     include:
+        - python: "3.6"
         - python: "3.5"
         - python: "2.7" 
 
@@ -16,11 +17,7 @@ before_install:
 
 install: 
     - conda install --yes pytest lxml python=${TRAVIS_PYTHON_VERSION}
-    - python setup.py develop
+    - pip install -e .
 
 script: 
-    - make test
-
-#after_success:
-#    coveralls
-
+    - pytest
